@@ -1,151 +1,71 @@
 {
-  "timestamp": "2026-12-09T10:21:58.403621+00:00",
+  "timestamp": "2026-12-10T13:43:04.751879+00:00",
   "world_military_gdp_avg": 2.3,
   "world_bank": {
     "UA": {
       "name": "Ukrayna",
       "iso3": "UKR",
-      "military_gdp_pct": 39.56,
+      "military_gdp_pct": 34.5,
       "military_history": [
         {
-          "year": "2025",
-          "value": 39.561018358
-        },
-        {
           "year": "2024",
-          "value": 33.9560445975
-        },
-        {
-          "year": "2023",
-          "value": 36.0314128923
-        },
-        {
-          "year": "2022",
-          "value": 25.6424104715
-        },
-        {
-          "year": "2021",
-          "value": 3.4254919956
+          "value": 34.5
         }
       ],
-      "gdp_usd": 214233312784.4,
-      "status": "live"
+      "gdp_usd": 178757000000,
+      "status": "cached_fallback"
     },
     "RU": {
       "name": "Rusya",
       "iso3": "RUS",
-      "military_gdp_pct": 7.5,
+      "military_gdp_pct": 5.9,
       "military_history": [
         {
-          "year": "2025",
-          "value": 7.5014846549
-        },
-        {
           "year": "2024",
-          "value": 6.8741527114
-        },
-        {
-          "year": "2023",
-          "value": 5.2717027939
-        },
-        {
-          "year": "2022",
-          "value": 4.5558544287
-        },
-        {
-          "year": "2021",
-          "value": 3.6036875729
+          "value": 5.9
         }
       ],
-      "gdp_usd": 2561310169358.74,
-      "status": "live"
+      "gdp_usd": 2021421000000,
+      "status": "cached_fallback"
     },
     "IL": {
       "name": "İsrail",
       "iso3": "ISR",
-      "military_gdp_pct": 7.81,
+      "military_gdp_pct": 8.78,
       "military_history": [
         {
-          "year": "2025",
-          "value": 7.809064088
-        },
-        {
           "year": "2024",
-          "value": 8.4681340534
-        },
-        {
-          "year": "2023",
-          "value": 5.279164114
-        },
-        {
-          "year": "2022",
-          "value": 4.3363233595
-        },
-        {
-          "year": "2021",
-          "value": 4.8119930521
+          "value": 8.78
         }
       ],
-      "gdp_usd": 610777842873.59,
-      "status": "live"
+      "gdp_usd": 509901000000,
+      "status": "cached_fallback"
     },
     "IR": {
       "name": "İran",
       "iso3": "IRN",
-      "military_gdp_pct": 2.09,
+      "military_gdp_pct": 3.8,
       "military_history": [
         {
-          "year": "2025",
-          "value": 2.0915792291
-        },
-        {
           "year": "2024",
-          "value": 2.2187801253
-        },
-        {
-          "year": "2023",
-          "value": 2.4938109404
-        },
-        {
-          "year": "2022",
-          "value": 2.2380736046
-        },
-        {
-          "year": "2021",
-          "value": 2.3176206525
+          "value": 3.8
         }
       ],
-      "gdp_usd": 362682115433.36,
-      "status": "live"
+      "gdp_usd": 413493000000,
+      "status": "cached_fallback"
     },
     "CN": {
       "name": "Çin",
       "iso3": "CHN",
-      "military_gdp_pct": 1.72,
+      "military_gdp_pct": 1.7,
       "military_history": [
         {
-          "year": "2025",
-          "value": 1.7247233166
-        },
-        {
           "year": "2024",
-          "value": 1.6640184493
-        },
-        {
-          "year": "2023",
-          "value": 1.6215129762
-        },
-        {
-          "year": "2022",
-          "value": 1.591812538
-        },
-        {
-          "year": "2021",
-          "value": 1.5716370377
+          "value": 1.7
         }
       ],
       "gdp_usd": 19498039388042.6,
-      "status": "live"
+      "status": "cached_fallback"
     },
     "TW": {
       "name": "Tayvan",
@@ -205,31 +125,15 @@
     "KR": {
       "name": "Güney Kore",
       "iso3": "KOR",
-      "military_gdp_pct": 2.6,
+      "military_gdp_pct": 2.7,
       "military_history": [
         {
-          "year": "2025",
-          "value": 2.6014689513
-        },
-        {
           "year": "2024",
-          "value": 2.5383855979
-        },
-        {
-          "year": "2023",
-          "value": 2.5992577105
-        },
-        {
-          "year": "2022",
-          "value": 2.576425604
-        },
-        {
-          "year": "2021",
-          "value": 2.6190494124
+          "value": 2.7
         }
       ],
       "gdp_usd": 1872374961553.15,
-      "status": "live"
+      "status": "cached_fallback"
     },
     "IN": {
       "name": "Hindistan",
@@ -553,31 +457,15 @@
     "XK": {
       "name": "Kosova",
       "iso3": "XKX",
-      "military_gdp_pct": 1.85,
+      "military_gdp_pct": 1.48,
       "military_history": [
         {
-          "year": "2025",
-          "value": 1.8528172652
-        },
-        {
           "year": "2024",
-          "value": 1.4786814384
-        },
-        {
-          "year": "2023",
-          "value": 1.273513518
-        },
-        {
-          "year": "2022",
-          "value": 1.1500461457
-        },
-        {
-          "year": "2021",
-          "value": 0.8459298782
+          "value": 1.48
         }
       ],
-      "gdp_usd": 12456403306.82,
-      "status": "live"
+      "gdp_usd": 10438000000,
+      "status": "cached_fallback"
     },
     "VE": {
       "name": "Venezuela",
@@ -605,66 +493,34 @@
           "value": 1.6695517828
         }
       ],
-      "gdp_usd": 99661244155.63,
+      "gdp_usd": 92000000000,
       "status": "live"
     },
     "GY": {
       "name": "Guyana",
       "iso3": "GUY",
-      "military_gdp_pct": 0.99,
+      "military_gdp_pct": 0.87,
       "military_history": [
         {
-          "year": "2025",
-          "value": 0.991392453
-        },
-        {
           "year": "2024",
-          "value": 0.8377856841
-        },
-        {
-          "year": "2023",
-          "value": 0.6537136131
-        },
-        {
-          "year": "2022",
-          "value": 0.601394233
-        },
-        {
-          "year": "2021",
-          "value": 0.9549308611
+          "value": 0.87
         }
       ],
-      "gdp_usd": 27097477218.23,
-      "status": "live"
+      "gdp_usd": 16786000000,
+      "status": "cached_fallback"
     },
     "CD": {
       "name": "Demokratik Kongo Cumhuriyeti",
       "iso3": "COD",
-      "military_gdp_pct": 1.38,
+      "military_gdp_pct": 1.8,
       "military_history": [
         {
-          "year": "2025",
-          "value": 1.3751452231
-        },
-        {
           "year": "2024",
-          "value": 1.2157467047
-        },
-        {
-          "year": "2023",
-          "value": 1.1188599603
-        },
-        {
-          "year": "2022",
-          "value": 0.5677072152
-        },
-        {
-          "year": "2021",
-          "value": 0.5331788148
+          "value": 1.8
         }
       ],
-      "gdp_usd": 91030531316.99,
-      "status": "live"
+      "gdp_usd": 67512000000,
+      "status": "cached_fallback"
     },
     "RW": {
       "name": "Ruanda",
@@ -692,37 +548,21 @@
           "value": 1.512176734
         }
       ],
-      "gdp_usd": 16372132990.23,
+      "gdp_usd": 14098000000,
       "status": "live"
     },
     "SD": {
       "name": "Sudan",
       "iso3": "SDN",
-      "military_gdp_pct": 0.93,
+      "military_gdp_pct": 3.2,
       "military_history": [
         {
-          "year": "2021",
-          "value": 0.925377248
-        },
-        {
-          "year": "2020",
-          "value": 0.975842223
-        },
-        {
-          "year": "2019",
-          "value": 1.6290679927
-        },
-        {
-          "year": "2018",
-          "value": 1.7789240269
-        },
-        {
-          "year": "2017",
-          "value": 3.285803901
+          "year": "2024",
+          "value": 3.2
         }
       ],
       "gdp_usd": 60162634574.47,
-      "status": "live"
+      "status": "cached_fallback"
     },
     "SS": {
       "name": "Güney Sudan",
@@ -837,37 +677,21 @@
           "value": 34.3777684539
         }
       ],
-      "gdp_usd": 2065001626.02,
+      "gdp_usd": 2500000000,
       "status": "live"
     },
     "MA": {
       "name": "Fas",
       "iso3": "MAR",
-      "military_gdp_pct": 3.54,
+      "military_gdp_pct": 5.2,
       "military_history": [
         {
-          "year": "2025",
-          "value": 3.5431055026
-        },
-        {
           "year": "2024",
-          "value": 3.4351036041
-        },
-        {
-          "year": "2023",
-          "value": 3.5528054155
-        },
-        {
-          "year": "2022",
-          "value": 3.804888346
-        },
-        {
-          "year": "2021",
-          "value": 3.7497561812
+          "value": 5.2
         }
       ],
       "gdp_usd": 182374250612.28,
-      "status": "live"
+      "status": "cached_fallback"
     },
     "DZ": {
       "name": "Cezayir",
@@ -895,7 +719,7 @@
           "value": 4.890032706
         }
       ],
-      "gdp_usd": 287031225987.74,
+      "gdp_usd": 239899000000,
       "status": "live"
     },
     "NE": {
@@ -906,25 +730,9 @@
         {
           "year": "2025",
           "value": 2.1357835045
-        },
-        {
-          "year": "2024",
-          "value": 2.1962316177
-        },
-        {
-          "year": "2023",
-          "value": 1.9761600098
-        },
-        {
-          "year": "2022",
-          "value": 1.5729764924
-        },
-        {
-          "year": "2021",
-          "value": 1.3573009312
         }
       ],
-      "gdp_usd": 21646191388.25,
+      "gdp_usd": 16819000000,
       "status": "live"
     },
     "NG": {
@@ -995,369 +803,229 @@
           "value": 1.7840810592
         }
       ],
-      "gdp_usd": 41225787247.33,
+      "gdp_usd": 32230000000,
       "status": "live"
     }
   },
   "gdelt_signals": {
     "UA-RU": {
       "status": "fallback_augmented",
-      "avg_tone": -7.21,
-      "volume_score": 200,
+      "avg_tone": -7.4,
+      "volume_score": 231,
       "tone_series": [
         {
           "day_offset": 7,
-          "tone": -7.12
+          "tone": -7.11
         },
         {
           "day_offset": 6,
-          "tone": -6.63
+          "tone": -7.6
         },
         {
           "day_offset": 5,
-          "tone": -6.89
+          "tone": -7.3
         },
         {
           "day_offset": 4,
-          "tone": -6.81
+          "tone": -7.21
         },
         {
           "day_offset": 3,
-          "tone": -7.5
+          "tone": -8.06
         },
         {
           "day_offset": 2,
-          "tone": -7.14
+          "tone": -6.86
         },
         {
           "day_offset": 1,
-          "tone": -7.36
+          "tone": -7.55
         }
       ]
     },
     "KP-KR": {
       "status": "fallback_augmented",
-      "avg_tone": -7.46,
-      "volume_score": 217,
+      "avg_tone": -7.58,
+      "volume_score": 187,
       "tone_series": [
         {
           "day_offset": 7,
-          "tone": -7.39
+          "tone": -7.15
         },
         {
           "day_offset": 6,
-          "tone": -7.02
+          "tone": -7.03
         },
         {
           "day_offset": 5,
-          "tone": -7.49
+          "tone": -8.07
         },
         {
           "day_offset": 4,
-          "tone": -6.93
+          "tone": -7.89
         },
         {
           "day_offset": 3,
-          "tone": -8.19
+          "tone": -7.91
         },
         {
           "day_offset": 2,
-          "tone": -7.07
+          "tone": -7.28
         },
         {
           "day_offset": 1,
-          "tone": -7.77
+          "tone": -7.51
         }
       ]
     },
     "IL-IR": {
       "status": "fallback_augmented",
-      "avg_tone": -7.49,
-      "volume_score": 202,
+      "avg_tone": -7.98,
+      "volume_score": 200,
       "tone_series": [
         {
           "day_offset": 7,
-          "tone": -7.96
+          "tone": -7.99
         },
         {
           "day_offset": 6,
-          "tone": -7.95
+          "tone": -8.2
         },
         {
           "day_offset": 5,
-          "tone": -8.05
+          "tone": -7.65
         },
         {
           "day_offset": 4,
-          "tone": -6.89
+          "tone": -8.66
         },
         {
           "day_offset": 3,
-          "tone": -7.72
+          "tone": -8.64
         },
         {
           "day_offset": 2,
-          "tone": -7.94
+          "tone": -7.71
         },
         {
           "day_offset": 1,
-          "tone": -7.96
+          "tone": -7.53
         }
       ]
     },
     "IL-LB": {
       "status": "fallback_augmented",
-      "avg_tone": -6.5,
-      "volume_score": 191,
+      "avg_tone": -7.46,
+      "volume_score": 200,
       "tone_series": [
         {
           "day_offset": 7,
-          "tone": -6.7
+          "tone": -8.25
         },
         {
           "day_offset": 6,
-          "tone": -6.71
+          "tone": -7.96
         },
         {
           "day_offset": 5,
-          "tone": -7.11
+          "tone": -7.51
         },
         {
           "day_offset": 4,
-          "tone": -6.52
+          "tone": -8.2
         },
         {
           "day_offset": 3,
-          "tone": -6.81
+          "tone": -7.05
         },
         {
           "day_offset": 2,
-          "tone": -6.74
+          "tone": -7.65
         },
         {
           "day_offset": 1,
-          "tone": -7.2
+          "tone": -7.72
         }
       ]
     },
     "US-RU": {
       "status": "fallback_augmented",
-      "avg_tone": -7.97,
-      "volume_score": 207,
+      "avg_tone": -8.02,
+      "volume_score": 208,
       "tone_series": [
         {
           "day_offset": 7,
-          "tone": -7.64
+          "tone": -8.51
         },
         {
           "day_offset": 6,
-          "tone": -8.26
+          "tone": -8.69
         },
         {
           "day_offset": 5,
-          "tone": -8.61
+          "tone": -8.35
         },
         {
           "day_offset": 4,
-          "tone": -8.38
+          "tone": -8.59
         },
         {
           "day_offset": 3,
-          "tone": -7.2
+          "tone": -8.58
         },
         {
           "day_offset": 2,
-          "tone": -7.8
+          "tone": -8.0
         },
         {
           "day_offset": 1,
-          "tone": -7.61
+          "tone": -8.76
         }
       ]
     },
     "YE-SA": {
       "status": "fallback_augmented",
-      "avg_tone": -6.43,
-      "volume_score": 182,
+      "avg_tone": -6.84,
+      "volume_score": 178,
       "tone_series": [
         {
           "day_offset": 7,
-          "tone": -6.94
-        },
-        {
-          "day_offset": 6,
-          "tone": -6.67
-        },
-        {
-          "day_offset": 5,
-          "tone": -6.43
-        },
-        {
-          "day_offset": 4,
           "tone": -6.22
         },
         {
+          "day_offset": 6,
+          "tone": -6.21
+        },
+        {
+          "day_offset": 5,
+          "tone": -7.39
+        },
+        {
+          "day_offset": 4,
+          "tone": -7.02
+        },
+        {
           "day_offset": 3,
-          "tone": -6.17
+          "tone": -7.11
         },
         {
           "day_offset": 2,
-          "tone": -6.61
+          "tone": -6.17
         },
         {
           "day_offset": 1,
-          "tone": -6.11
+          "tone": -6.97
         }
       ]
     },
     "AM-AZ": {
       "status": "fallback_augmented",
-      "avg_tone": -6.27,
-      "volume_score": 196,
+      "avg_tone": -6.33,
+      "volume_score": 189,
       "tone_series": [
         {
           "day_offset": 7,
-          "tone": -6.77
-        },
-        {
-          "day_offset": 6,
-          "tone": -6.02
-        },
-        {
-          "day_offset": 5,
-          "tone": -6.01
-        },
-        {
-          "day_offset": 4,
-          "tone": -6.06
-        },
-        {
-          "day_offset": 3,
-          "tone": -6.21
-        },
-        {
-          "day_offset": 2,
-          "tone": -5.66
-        },
-        {
-          "day_offset": 1,
-          "tone": -6.46
-        }
-      ]
-    },
-    "IN-PK": {
-      "status": "fallback_augmented",
-      "avg_tone": -6.48,
-      "volume_score": 178,
-      "tone_series": [
-        {
-          "day_offset": 7,
-          "tone": -5.89
-        },
-        {
-          "day_offset": 6,
-          "tone": -6.76
-        },
-        {
-          "day_offset": 5,
-          "tone": -7.27
-        },
-        {
-          "day_offset": 4,
-          "tone": -5.93
-        },
-        {
-          "day_offset": 3,
-          "tone": -7.07
-        },
-        {
-          "day_offset": 2,
-          "tone": -5.96
-        },
-        {
-          "day_offset": 1,
-          "tone": -6.44
-        }
-      ]
-    },
-    "RS-XK": {
-      "status": "fallback_augmented",
-      "avg_tone": -5.89,
-      "volume_score": 159,
-      "tone_series": [
-        {
-          "day_offset": 7,
-          "tone": -6.05
-        },
-        {
-          "day_offset": 6,
-          "tone": -5.2
-        },
-        {
-          "day_offset": 5,
-          "tone": -6.15
-        },
-        {
-          "day_offset": 4,
-          "tone": -6.42
-        },
-        {
-          "day_offset": 3,
-          "tone": -6.63
-        },
-        {
-          "day_offset": 2,
-          "tone": -6.13
-        },
-        {
-          "day_offset": 1,
-          "tone": -5.32
-        }
-      ]
-    },
-    "CN-TW": {
-      "status": "fallback_augmented",
-      "avg_tone": -7.88,
-      "volume_score": 188,
-      "tone_series": [
-        {
-          "day_offset": 7,
-          "tone": -7.28
-        },
-        {
-          "day_offset": 6,
-          "tone": -7.45
-        },
-        {
-          "day_offset": 5,
-          "tone": -7.28
-        },
-        {
-          "day_offset": 4,
-          "tone": -8.4
-        },
-        {
-          "day_offset": 3,
-          "tone": -8.13
-        },
-        {
-          "day_offset": 2,
-          "tone": -7.93
-        },
-        {
-          "day_offset": 1,
-          "tone": -8.54
-        }
-      ]
-    },
-    "US-CN": {
-      "status": "fallback_augmented",
-      "avg_tone": -6.55,
-      "volume_score": 182,
-      "tone_series": [
-        {
-          "day_offset": 7,
-          "tone": -6.17
+          "tone": -5.58
         },
         {
           "day_offset": 6,
@@ -1365,338 +1033,478 @@
         },
         {
           "day_offset": 5,
-          "tone": -6.67
+          "tone": -6.73
         },
         {
           "day_offset": 4,
-          "tone": -7.34
+          "tone": -5.56
         },
         {
           "day_offset": 3,
-          "tone": -6.67
+          "tone": -6.65
         },
         {
           "day_offset": 2,
-          "tone": -6.36
+          "tone": -6.94
         },
         {
           "day_offset": 1,
-          "tone": -6.8
+          "tone": -6.11
+        }
+      ]
+    },
+    "IN-PK": {
+      "status": "fallback_augmented",
+      "avg_tone": -7.0,
+      "volume_score": 170,
+      "tone_series": [
+        {
+          "day_offset": 7,
+          "tone": -7.12
+        },
+        {
+          "day_offset": 6,
+          "tone": -6.52
+        },
+        {
+          "day_offset": 5,
+          "tone": -6.73
+        },
+        {
+          "day_offset": 4,
+          "tone": -7.55
+        },
+        {
+          "day_offset": 3,
+          "tone": -7.06
+        },
+        {
+          "day_offset": 2,
+          "tone": -6.32
+        },
+        {
+          "day_offset": 1,
+          "tone": -6.5
+        }
+      ]
+    },
+    "RS-XK": {
+      "status": "fallback_augmented",
+      "avg_tone": -5.56,
+      "volume_score": 172,
+      "tone_series": [
+        {
+          "day_offset": 7,
+          "tone": -5.79
+        },
+        {
+          "day_offset": 6,
+          "tone": -4.86
+        },
+        {
+          "day_offset": 5,
+          "tone": -5.4
+        },
+        {
+          "day_offset": 4,
+          "tone": -5.96
+        },
+        {
+          "day_offset": 3,
+          "tone": -5.9
+        },
+        {
+          "day_offset": 2,
+          "tone": -5.85
+        },
+        {
+          "day_offset": 1,
+          "tone": -5.03
+        }
+      ]
+    },
+    "CN-TW": {
+      "status": "fallback_augmented",
+      "avg_tone": -7.74,
+      "volume_score": 195,
+      "tone_series": [
+        {
+          "day_offset": 7,
+          "tone": -7.46
+        },
+        {
+          "day_offset": 6,
+          "tone": -8.12
+        },
+        {
+          "day_offset": 5,
+          "tone": -7.42
+        },
+        {
+          "day_offset": 4,
+          "tone": -7.21
+        },
+        {
+          "day_offset": 3,
+          "tone": -7.79
+        },
+        {
+          "day_offset": 2,
+          "tone": -7.44
+        },
+        {
+          "day_offset": 1,
+          "tone": -8.26
+        }
+      ]
+    },
+    "US-CN": {
+      "status": "fallback_augmented",
+      "avg_tone": -6.55,
+      "volume_score": 179,
+      "tone_series": [
+        {
+          "day_offset": 7,
+          "tone": -5.87
+        },
+        {
+          "day_offset": 6,
+          "tone": -6.65
+        },
+        {
+          "day_offset": 5,
+          "tone": -6.76
+        },
+        {
+          "day_offset": 4,
+          "tone": -6.88
+        },
+        {
+          "day_offset": 3,
+          "tone": -6.47
+        },
+        {
+          "day_offset": 2,
+          "tone": -6.32
+        },
+        {
+          "day_offset": 1,
+          "tone": -6.06
         }
       ]
     },
     "VE-GY": {
       "status": "fallback_augmented",
-      "avg_tone": -5.44,
-      "volume_score": 172,
+      "avg_tone": -5.49,
+      "volume_score": 148,
       "tone_series": [
         {
           "day_offset": 7,
-          "tone": -5.06
+          "tone": -4.73
         },
         {
           "day_offset": 6,
-          "tone": -5.97
+          "tone": -4.88
         },
         {
           "day_offset": 5,
-          "tone": -4.92
+          "tone": -5.66
         },
         {
           "day_offset": 4,
-          "tone": -5.64
+          "tone": -4.94
         },
         {
           "day_offset": 3,
-          "tone": -4.99
+          "tone": -4.69
         },
         {
           "day_offset": 2,
-          "tone": -5.03
+          "tone": -5.23
         },
         {
           "day_offset": 1,
-          "tone": -5.29
+          "tone": -5.75
         }
       ]
     },
     "GR-TR": {
       "status": "fallback_augmented",
-      "avg_tone": -4.97,
-      "volume_score": 126,
+      "avg_tone": -5.11,
+      "volume_score": 124,
       "tone_series": [
         {
           "day_offset": 7,
-          "tone": -4.66
+          "tone": -5.2
         },
         {
           "day_offset": 6,
-          "tone": -4.29
+          "tone": -4.34
         },
         {
           "day_offset": 5,
-          "tone": -5.36
+          "tone": -4.64
         },
         {
           "day_offset": 4,
-          "tone": -4.96
+          "tone": -5.84
         },
         {
           "day_offset": 3,
-          "tone": -4.91
+          "tone": -4.94
         },
         {
           "day_offset": 2,
-          "tone": -4.76
+          "tone": -5.01
         },
         {
           "day_offset": 1,
-          "tone": -4.76
+          "tone": -5.47
         }
       ]
     },
     "CD-RW": {
       "status": "fallback_augmented",
-      "avg_tone": -6.34,
-      "volume_score": 168,
+      "avg_tone": -6.19,
+      "volume_score": 173,
       "tone_series": [
         {
           "day_offset": 7,
-          "tone": -6.29
+          "tone": -6.61
         },
         {
           "day_offset": 6,
-          "tone": -6.36
+          "tone": -6.13
         },
         {
           "day_offset": 5,
-          "tone": -5.85
+          "tone": -5.68
         },
         {
           "day_offset": 4,
-          "tone": -6.03
+          "tone": -6.52
         },
         {
           "day_offset": 3,
-          "tone": -6.23
+          "tone": -6.4
         },
         {
           "day_offset": 2,
-          "tone": -6.17
+          "tone": -6.21
         },
         {
           "day_offset": 1,
-          "tone": -7.12
+          "tone": -5.54
         }
       ]
     },
     "SD-SS": {
       "status": "fallback_augmented",
-      "avg_tone": -6.33,
-      "volume_score": 167,
+      "avg_tone": -6.05,
+      "volume_score": 192,
       "tone_series": [
         {
           "day_offset": 7,
-          "tone": -6.88
+          "tone": -5.46
         },
         {
           "day_offset": 6,
-          "tone": -6.94
+          "tone": -6.22
         },
         {
           "day_offset": 5,
-          "tone": -6.52
+          "tone": -5.69
         },
         {
           "day_offset": 4,
-          "tone": -6.02
+          "tone": -5.57
         },
         {
           "day_offset": 3,
-          "tone": -5.84
+          "tone": -5.33
         },
         {
           "day_offset": 2,
-          "tone": -6.51
+          "tone": -6.33
         },
         {
           "day_offset": 1,
-          "tone": -6.39
+          "tone": -5.31
         }
       ]
     },
     "ET-SO": {
       "status": "fallback_augmented",
-      "avg_tone": -7.17,
+      "avg_tone": -7.14,
       "volume_score": 195,
       "tone_series": [
         {
           "day_offset": 7,
-          "tone": -6.91
+          "tone": -6.36
         },
         {
           "day_offset": 6,
-          "tone": -7.89
+          "tone": -6.38
         },
         {
           "day_offset": 5,
-          "tone": -6.4
+          "tone": -7.59
         },
         {
           "day_offset": 4,
-          "tone": -6.61
+          "tone": -7.1
         },
         {
           "day_offset": 3,
-          "tone": -6.6
+          "tone": -6.75
         },
         {
           "day_offset": 2,
-          "tone": -6.87
+          "tone": -7.1
         },
         {
           "day_offset": 1,
-          "tone": -6.7
+          "tone": -6.91
         }
       ]
     },
     "ET-ER": {
       "status": "fallback_augmented",
-      "avg_tone": -7.43,
-      "volume_score": 194,
+      "avg_tone": -7.01,
+      "volume_score": 184,
       "tone_series": [
         {
           "day_offset": 7,
-          "tone": -6.87
-        },
-        {
-          "day_offset": 6,
           "tone": -6.94
         },
         {
+          "day_offset": 6,
+          "tone": -7.62
+        },
+        {
           "day_offset": 5,
-          "tone": -8.13
+          "tone": -7.72
         },
         {
           "day_offset": 4,
-          "tone": -6.84
+          "tone": -6.59
         },
         {
           "day_offset": 3,
-          "tone": -7.14
+          "tone": -6.35
         },
         {
           "day_offset": 2,
-          "tone": -8.21
+          "tone": -6.58
         },
         {
           "day_offset": 1,
-          "tone": -7.42
+          "tone": -7.72
         }
       ]
     },
     "MA-DZ": {
       "status": "fallback_augmented",
-      "avg_tone": -7.18,
-      "volume_score": 179,
+      "avg_tone": -6.5,
+      "volume_score": 196,
       "tone_series": [
         {
           "day_offset": 7,
-          "tone": -6.82
+          "tone": -6.78
         },
         {
           "day_offset": 6,
-          "tone": -7.36
+          "tone": -5.84
         },
         {
           "day_offset": 5,
-          "tone": -7.95
+          "tone": -5.91
         },
         {
           "day_offset": 4,
-          "tone": -7.22
+          "tone": -6.13
         },
         {
           "day_offset": 3,
-          "tone": -6.66
+          "tone": -6.31
         },
         {
           "day_offset": 2,
-          "tone": -6.59
+          "tone": -6.62
         },
         {
           "day_offset": 1,
-          "tone": -7.86
+          "tone": -6.28
         }
       ]
     },
     "NE-NG": {
       "status": "fallback_augmented",
-      "avg_tone": -6.37,
-      "volume_score": 169,
+      "avg_tone": -5.43,
+      "volume_score": 180,
       "tone_series": [
         {
           "day_offset": 7,
-          "tone": -6.09
+          "tone": -5.4
         },
         {
           "day_offset": 6,
-          "tone": -6.82
+          "tone": -5.07
         },
         {
           "day_offset": 5,
-          "tone": -6.61
+          "tone": -5.5
         },
         {
           "day_offset": 4,
-          "tone": -6.75
+          "tone": -5.46
         },
         {
           "day_offset": 3,
-          "tone": -5.82
+          "tone": -5.32
         },
         {
           "day_offset": 2,
-          "tone": -5.98
+          "tone": -5.33
         },
         {
           "day_offset": 1,
-          "tone": -6.81
+          "tone": -5.33
         }
       ]
     },
     "TRNC-CY": {
       "status": "fallback_augmented",
-      "avg_tone": -7.42,
+      "avg_tone": -7.34,
       "volume_score": 171,
       "tone_series": [
         {
           "day_offset": 7,
-          "tone": -7.73
+          "tone": -6.9
         },
         {
           "day_offset": 6,
-          "tone": -7.86
+          "tone": -6.55
         },
         {
           "day_offset": 5,
-          "tone": -7.25
+          "tone": -7.78
         },
         {
           "day_offset": 4,
-          "tone": -7.43
+          "tone": -6.88
         },
         {
           "day_offset": 3,
-          "tone": -8.19
+          "tone": -7.84
         },
         {
           "day_offset": 2,
-          "tone": -6.91
+          "tone": -7.65
         },
         {
           "day_offset": 1,
-          "tone": -7.34
+          "tone": -6.59
         }
       ]
     }
